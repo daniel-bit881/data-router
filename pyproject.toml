@@ -1,0 +1,13 @@
+[tool.poetry]
+name = "data-router"
+version = "1.0"
+dependencies = [
+	"fastapi",
+	"uvicorn",
+	"docker",
+	"psycopg2",
+	"sqlalchemy"
+]
+
+[tool.poetry.dev-dependencies]
+pytest = "^5.2"
