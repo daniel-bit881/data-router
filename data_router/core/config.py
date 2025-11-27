@@ -1,12 +1,17 @@
-import os
+"""
+data_router.core.config
+======================
 
-class Config:
-    DATABASE_HOST = os.environ.get('DATABASE_HOST')
-    DATABASE_PORT = os.environ.get('DATABASE_PORT')
-    DATABASE_NAME = os.environ.get('DATABASE_NAME')
-    DATABASE_USER = os.environ.get('DATABASE_USER')
-    DATABASE_PASSWORD = os.environ.get('DATABASE_PASSWORD')
+This module contains configuration settings for the data router.
+"""
 
-class PipelineConfig:
-    MAX PIPELINE_NAME_LENGTH = 255
-    MAX_PIPELINE_DESCRIPTION_LENGTH = 500
+from pydantic import BaseSettings
+
+class Settings(BaseSettings):
+    database_host: str
+    database_port: int
+    database_username: str
+    database_password: str
+
+    class Config:
+        env_file = '.env'
