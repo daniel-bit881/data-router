@@ -1,6 +1,4 @@
+# noqa
 """
-data_router.core
-==================
-
-This package contains the core functionality of the data router.
+data_router core module.
 """

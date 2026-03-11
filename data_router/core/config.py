@@ -1,17 +1,15 @@
+# noqa
 """
-data_router.core.config
-======================
+data_router configuration module.
 
-This module contains configuration settings for the data router.
+Attributes:
+    CONFIG (dict): Application configuration.
 """
 
-from pydantic import BaseSettings
-
-class Settings(BaseSettings):
-    database_host: str
-    database_port: int
-    database_username: str
-    database_password: str
-
-    class Config:
-        env_file = '.env'
+CONFIG = {
+    'DATABASE_HOST': 'localhost',
+    'DATABASE_PORT': 5432,
+    'DATABASE_USER': 'user',
+    'DATABASE_PASSWORD': 'password',
+    'DATABASE_NAME': 'database'
+}
